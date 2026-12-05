@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cqujxulvqjcm3"]
+
+[ext_resource type="PackedScene" uid="uid://dhhehexlusav7" path="res://scenes/map.tscn" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://mx0or50q56jc" path="res://scenes/player.tscn" id="2_0wfyh"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o5qli"]
+sky_top_color = Color(0.14430237, 0.15718234, 0.19140625, 1)
+sky_horizon_color = Color(0.1668396, 0.19075772, 0.30078125, 1)
+sky_curve = 0.23537512
+sky_cover_modulate = Color(0.33203125, 0.33203125, 0.33203125, 1)
+ground_bottom_color = Color(0.06750488, 0.07797239, 0.109375, 1)
+ground_horizon_color = Color(0.15130615, 0.17890924, 0.26171875, 1)
+energy_multiplier = 0.2
+
+[sub_resource type="Sky" id="Sky_o6xl0"]
+sky_material = SubResource("ProceduralSkyMaterial_o5qli")
+
+[sub_resource type="Environment" id="Environment_tipki"]
+background_mode = 2
+sky = SubResource("Sky_o6xl0")
+fog_light_color = Color(0.6109619, 0.71032715, 0.859375, 1)
+fog_light_energy = 0.4
+fog_sky_affect = 0.01
+
+[node name="Main" type="Node3D" unique_id=626473282]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1102417073]
+environment = SubResource("Environment_tipki")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=691278978]
+transform = Transform3D(0.8758354, -0.16999145, 0.45168048, -0.48260996, -0.3084987, 0.819705, 4.877851e-09, -0.9359121, -0.35223365, 6.4730196, -2.4627185, 1.4445517)
+light_color = Color(0.78515625, 0.90234375, 1, 1)
+light_energy = 0.1
+shadow_enabled = true
+
+[node name="Map" parent="." unique_id=1920540552 instance=ExtResource("1_sugp2")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1938295893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014327168, 2.5273852, -0.019218445)
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Player" parent="." unique_id=187859185 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8665009, 2.1835206)

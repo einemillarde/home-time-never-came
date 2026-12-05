@@ -1,0 +1,7 @@
+Options menu settings:
+    Master Volume
+    Window Mode
+    Keybindings
+    Mouse Sensitivity
+    Hud Settings
+    Apply, Revert, and Reset to default buttons
