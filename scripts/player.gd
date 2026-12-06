@@ -7,6 +7,7 @@ extends CharacterBody3D
 @onready var camera: Camera3D = $Camera3D
 @onready var standing_collision_shape: CollisionShape3D = $CollisionShape3D
 @onready var crouched_collision_shape: CollisionShape3D = $CollisionShape3D2
+@onready var escape_menu: PanelContainer = $"../CanvasLayer/EscapeMenu"
 
 var cam_standing_height: float
 var cam_crouching_height: float
@@ -15,19 +16,29 @@ func _ready() -> void:
     cam_standing_height = camera.position.y
     cam_crouching_height = cam_standing_height - 0.7
 
-func _unhandled_input(event: InputEvent) -> void:
-    # Only look around while the cursor is captured
+    var player_save: Variant = SaveAndLoad.save_contents.get("loadable", {}).get("player", {})
+    position = player_save.get("position")
+    rotation.y = player_save.get("rotation")
+
+func _input(event: InputEvent) -> void:
+    # The visible pause popup handles Escape itself. The player only opens it.
+    if event.is_action_pressed("escape") and not get_tree().paused:
+        escape_menu.pause_game()
+        get_viewport().set_input_as_handled()
+    elif event.is_action_pressed("click") and not escape_menu.visible and not get_tree().paused:
+        Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+        get_viewport().set_input_as_handled()
+
     if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
         rotate_y(-event.relative.x * mouse_sensitivity)
         camera.rotate_x(-event.relative.y * mouse_sensitivity)
         camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-89), deg_to_rad(89))
 
-    if event.is_action_pressed("grab"):
-        Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-    if event.is_action_pressed("escape"):
-        Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-
 func _physics_process(delta: float) -> void:
+    if get_tree().paused:
+        velocity = Vector3.ZERO
+        return
+
     # Add the gravity.
     if not is_on_floor():
         velocity += get_gravity() * delta

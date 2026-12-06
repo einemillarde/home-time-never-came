@@ -1,9 +1,12 @@
 extends Control
 
-@onready var new_game_warning_popup: PopupPanel = $NewGameWarningPopup
+@onready var new_game_warning_popup: PanelContainer = $NewGameWarningPopup
+
+func _ready() -> void:
+    new_game_warning_popup.hide()
 
 func _on_new_game_btn_pressed() -> void:
-    if SaveAndLoad.save_contents.hash() == SaveAndLoad.default_save_contents.hash() and false:
+    if SaveAndLoad.save_contents == SaveAndLoad.default_save_contents:
         get_tree().change_scene_to_file.call_deferred("res://scenes/main.tscn")
     else:
         new_game_warning_popup.show()
@@ -27,7 +30,7 @@ func _on_quit_btn_pressed() -> void:
 
 func _on_confirm_btn_pressed() -> void:
     SaveAndLoad.save_contents = SaveAndLoad.default_save_contents.duplicate(true)
-    if not SaveAndLoad._save():
+    if not SaveAndLoad.save_file():
         print("Failed to save")
     else:
         print("Save location: ", ProjectSettings.globalize_path(SaveAndLoad.save_location))

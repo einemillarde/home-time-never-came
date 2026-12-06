@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://germ24hy2m5n"]
+
+[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://new_theme.tres" id="1_jiqmh"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=1617696029]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -375.0
+offset_top = -128.0
+offset_right = 375.0
+offset_bottom = 128.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_jiqmh")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=349708948]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1129285465]
+layout_mode = 2
+theme_override_constants/separation = 100
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/VBoxContainer" unique_id=1985093035]
+layout_mode = 2
+columns = 2
+
+[node name="VolumeLabel" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1268984784]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Master Volume"
+
+[node name="VolumeSlider" type="HSlider" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1731867468]
+layout_mode = 2
+size_flags_horizontal = 3
+value = 100.0
+
+[node name="WindowLabel" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=1686077547]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Window Mode"
+
+[node name="OptionBtn" type="OptionButton" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=236199215]
+layout_mode = 2
+size_flags_horizontal = 3
+selected = 1
+item_count = 3
+popup/item_0/text = "Windowed"
+popup/item_0/id = 0
+popup/item_1/text = "Maximised"
+popup/item_1/id = 1
+popup/item_2/text = "FullScreen"
+popup/item_2/id = 2
+
+[node name="SensitivityLabel" type="Label" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=479211620]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mouse Sensitivity"
+
+[node name="SensetivitySlider" type="HSlider" parent="MarginContainer/VBoxContainer/GridContainer" unique_id=814012731]
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 0.001
+max_value = 0.01
+step = 0.0
+value = 0.005
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=795157064]
+layout_mode = 2
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="BackBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1689291828]
+layout_mode = 2
+text = "Back"
+
+[node name="ApplyBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=170618110]
+layout_mode = 2
+text = "Apply"
+
+[node name="RevertBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=2011097447]
+layout_mode = 2
+text = "Revert"
+
+[node name="ResetBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=700747803]
+layout_mode = 2
+text = "Reset to default"

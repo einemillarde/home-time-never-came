@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://dhhehexlusav7"]
 
-[ext_resource type="PackedScene" uid="uid://dmmb4pwgmjr21" path="res://scenes/classroom.tscn" id="1_gldc4"]
-[ext_resource type="PackedScene" uid="uid://bco3m5ptyyl34" path="res://scenes/teacher_chair.tscn" id="2_0cso3"]
-[ext_resource type="PackedScene" uid="uid://ca7xa0bfbepu" path="res://scenes/teacher_desk.tscn" id="3_2klcf"]
-[ext_resource type="PackedScene" uid="uid://csp1myoaf6r23" path="res://scenes/student_chair.tscn" id="4_2klcf"]
-[ext_resource type="PackedScene" uid="uid://du5d1popnng76" path="res://scenes/student_desk.tscn" id="5_2lpho"]
+[ext_resource type="PackedScene" uid="uid://dmmb4pwgmjr21" path="res://scenes/objects/classroom.tscn" id="1_gldc4"]
+[ext_resource type="PackedScene" uid="uid://bco3m5ptyyl34" path="res://scenes/objects/teacher_chair.tscn" id="2_0cso3"]
+[ext_resource type="PackedScene" uid="uid://ca7xa0bfbepu" path="res://scenes/objects/teacher_desk.tscn" id="3_2klcf"]
+[ext_resource type="PackedScene" uid="uid://csp1myoaf6r23" path="res://scenes/objects/student_chair.tscn" id="4_2klcf"]
+[ext_resource type="PackedScene" uid="uid://du5d1popnng76" path="res://scenes/objects/student_desk.tscn" id="5_2lpho"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2klcf"]
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
 
 [node name="Map" type="Node3D" unique_id=1920540552]
 
@@ -219,3 +223,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5005255, 0.4343866, -2.9594
 
 [node name="StudentDesk8" parent="Grp 4" unique_id=1025082859 instance=ExtResource("5_2lpho")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5059345, 0.43182886, -2.7857444)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1905786809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9870834, 0)
+size = Vector3(1, 0.19976807, 1)
+material = SubResource("StandardMaterial3D_2klcf")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="CSGBox3D" unique_id=286270686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1920793, 0)
+omni_range = 10.0

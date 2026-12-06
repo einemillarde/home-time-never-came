@@ -5,3 +5,5 @@ Options menu settings:
     Mouse Sensitivity
     Hud Settings
     Apply, Revert, and Reset to default buttons
+
+Post processing intensity levels based on stages of gameplay

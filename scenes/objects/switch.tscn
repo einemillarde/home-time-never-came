@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b2257i8h4c7ec"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ew8i5"]
+
+[node name="Switch" type="Node3D" unique_id=1037400899]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=24023988]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=796862226]
+shape = SubResource("BoxShape3D_ew8i5")
