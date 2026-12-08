@@ -2,8 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://dhhehexlusav7" path="res://scenes/map.tscn" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://mx0or50q56jc" path="res://scenes/player.tscn" id="2_0wfyh"]
-[ext_resource type="Shader" uid="uid://c744uy20u2k2r" path="res://post-processing.gdshader" id="3_sugp2"]
-[ext_resource type="PackedScene" uid="uid://4x8l7jre87qw" path="res://scenes/escape_menu.tscn" id="5_tbgi4"]
+[ext_resource type="Shader" uid="uid://c744uy20u2k2r" path="res://resources/post-processing.gdshader" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://4x8l7jre87qw" path="res://scenes/ui/escape_menu.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://germ24hy2m5n" path="res://scenes/ui/options_menu.tscn" id="5_tefeu"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o5qli"]
 sky_top_color = Color(0.14430237, 0.15718234, 0.19140625, 1)
@@ -65,3 +66,5 @@ offset_bottom = 648.0
 mouse_filter = 2
 
 [node name="EscapeMenu" parent="CanvasLayer" unique_id=1315691457 instance=ExtResource("5_tbgi4")]
+
+[node name="OptionsMenu" parent="CanvasLayer" unique_id=1617696029 instance=ExtResource("5_tefeu")]

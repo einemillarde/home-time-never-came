@@ -6,4 +6,6 @@ Options menu settings:
     Hud Settings
     Apply, Revert, and Reset to default buttons
 
+TODO: fix options menu from escape menu not interating glitch
+
 Post processing intensity levels based on stages of gameplay

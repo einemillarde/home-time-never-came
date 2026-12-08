@@ -1,6 +1,7 @@
 extends Control
 
 @onready var new_game_warning_popup: PanelContainer = $NewGameWarningPopup
+@onready var options_menu: PanelContainer = $OptionsMenu
 
 func _ready() -> void:
     new_game_warning_popup.hide()
@@ -21,7 +22,7 @@ func _on_help_btn_pressed() -> void:
 
 
 func _on_options_btn_pressed() -> void:
-    pass # Replace with function body.
+    options_menu.show()
 
 
 func _on_quit_btn_pressed() -> void:

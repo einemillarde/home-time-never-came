@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://4x8l7jre87qw"]
 
-[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://new_theme.tres" id="1_rqb4o"]
+[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://resources/main_theme.tres" id="1_rqb4o"]
 [ext_resource type="Script" uid="uid://gjwxgw6lbpdb" path="res://scripts/escape_menu.gd" id="2_qsd2a"]
 
-[node name="PopupPanel" type="PanelContainer" unique_id=1665095325]
+[node name="EscapeMenu" type="PanelContainer" unique_id=1665095325]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5

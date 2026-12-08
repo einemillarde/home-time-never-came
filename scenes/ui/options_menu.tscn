@@ -1,8 +1,31 @@
 [gd_scene format=3 uid="uid://germ24hy2m5n"]
 
-[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://new_theme.tres" id="1_jiqmh"]
+[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://resources/main_theme.tres" id="1_liyum"]
 
-[node name="PanelContainer" type="PanelContainer" unique_id=1617696029]
+[sub_resource type="GDScript" id="GDScript_liyum"]
+script/source = "extends PanelContainer
+
+func _ready() -> void:
+    hide()
+
+
+func _on_back_btn_pressed() -> void:
+    hide()
+
+
+func _on_apply_btn_pressed() -> void:
+    pass # Replace with function body.
+
+
+func _on_revert_btn_pressed() -> void:
+    pass # Replace with function body.
+
+
+func _on_reset_btn_pressed() -> void:
+    pass # Replace with function body.
+"
+
+[node name="OptionsMenu" type="PanelContainer" unique_id=1617696029]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -14,7 +37,8 @@ offset_right = 375.0
 offset_bottom = 128.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("1_jiqmh")
+theme = ExtResource("1_liyum")
+script = SubResource("GDScript_liyum")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=349708948]
 layout_mode = 2
@@ -87,3 +111,8 @@ text = "Revert"
 [node name="ResetBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=700747803]
 layout_mode = 2
 text = "Reset to default"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/BackBtn" to="." method="_on_back_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ApplyBtn" to="." method="_on_apply_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/RevertBtn" to="." method="_on_revert_btn_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ResetBtn" to="." method="_on_reset_btn_pressed"]

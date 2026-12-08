@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://brdnxnx2nyxfv"]
 
-[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://new_theme.tres" id="1_o7i0r"]
+[ext_resource type="Theme" uid="uid://c8vujs08m332g" path="res://resources/main_theme.tres" id="1_o7i0r"]
 [ext_resource type="Texture2D" uid="uid://bnmqm8uow7ews" path="res://assets/placeholder_game_main_screen_img.png" id="1_tx5wa"]
 [ext_resource type="Script" uid="uid://bo2ne3d5nvqjj" path="res://scripts/start_screen.gd" id="2_he1sj"]
+[ext_resource type="PackedScene" uid="uid://germ24hy2m5n" path="res://scenes/ui/options_menu.tscn" id="4_r2jwc"]
 
 [node name="Control" type="Control" unique_id=1543302478]
 layout_mode = 3
@@ -107,6 +108,9 @@ layout_mode = 2
 size_flags_horizontal = 0
 text = "Go Back
 "
+
+[node name="OptionsMenu" parent="." unique_id=1617696029 instance=ExtResource("4_r2jwc")]
+layout_mode = 1
 
 [connection signal="pressed" from="VBoxContainer/NewGameBtn" to="." method="_on_new_game_btn_pressed"]
 [connection signal="pressed" from="VBoxContainer/ContinueBtn" to="." method="_on_continue_btn_pressed"]

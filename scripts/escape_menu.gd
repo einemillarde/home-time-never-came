@@ -1,5 +1,7 @@
 extends PanelContainer
 
+@onready var options_menu: PanelContainer = $"../OptionsMenu"
+
 func _notification(what: int) -> void:
     if what == NOTIFICATION_WM_CLOSE_REQUEST:
         SaveAndLoad.update_save_contents()
@@ -14,7 +16,7 @@ func _ready() -> void:
     hide()
 
 func _input(event: InputEvent) -> void:
-    if visible and event.is_action_pressed("escape"):
+    if visible and event.is_action_pressed("escape") and not options_menu.visible:
         resume_game()
         get_viewport().set_input_as_handled()
 
@@ -44,7 +46,7 @@ func _on_quit_btn_pressed() -> void:
 
 
 func _on_options_btn_pressed() -> void:
-    pass
+    options_menu.show()
 
 
 func _on_help_btn_pressed() -> void:
