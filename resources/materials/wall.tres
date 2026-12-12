@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ciqegh2hm8grj"]
+
+[ext_resource type="Texture2D" uid="uid://cse12vfv04oo" path="res://assets/textures/wall_diff.png" id="1_5gtn7"]
+[ext_resource type="Texture2D" uid="uid://bj67c1qj5gowc" path="res://assets/textures/wall_normal.png" id="2_2opdx"]
+
+[resource]
+albedo_texture = ExtResource("1_5gtn7")
+roughness = 0.5
+normal_enabled = true
+normal_texture = ExtResource("2_2opdx")

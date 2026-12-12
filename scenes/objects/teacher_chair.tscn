@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bco3m5ptyyl34"]
 
-[ext_resource type="Texture2D" uid="uid://cw83lkmi2nuc4" path="res://assets/scene1/sum-teachers-setup_chair_Normal.png" id="1_slxs8"]
+[ext_resource type="Texture2D" uid="uid://cw83lkmi2nuc4" path="res://assets/textures/chair_cushion_normal.png" id="1_slxs8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sl5tn"]
 resource_name = "chair_mat.001"

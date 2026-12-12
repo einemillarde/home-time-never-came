@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://brc4pce4vd2o7"]
+
+[ext_resource type="Texture2D" uid="uid://bpijsrwqlm5w8" path="res://assets/textures/bin_bag_nor.png" id="1_wy0yf"]
+
+[resource]
+resource_name = "bin bag.001"
+cull_mode = 2
+albedo_color = Color(0.2732733, 0.6582192, 0.19694339, 1)
+roughness = 0.3
+normal_enabled = true
+normal_texture = ExtResource("1_wy0yf")

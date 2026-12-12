@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ko00lrdt6421"]
+
+[resource]
+resource_name = "whiteboard"
+cull_mode = 2
+metallic = 0.15
+roughness = 0.15

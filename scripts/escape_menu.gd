@@ -18,7 +18,6 @@ func _ready() -> void:
 func _input(event: InputEvent) -> void:
     if visible and event.is_action_pressed("escape") and not options_menu.visible:
         resume_game()
-        get_viewport().set_input_as_handled()
 
 func pause_game() -> void:
     get_tree().paused = true
@@ -42,7 +41,7 @@ func _on_quit_btn_pressed() -> void:
         return
     get_tree().paused = false
     Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-    get_tree().change_scene_to_file("res://scenes/start_screen.tscn")
+    get_tree().change_scene_to_file("res://scenes/ui/start_screen.tscn")
 
 
 func _on_options_btn_pressed() -> void:

@@ -1,0 +1,9 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://clvwtnyg04t58"]
+
+[ext_resource type="Texture2D" uid="uid://csp7b7bva0v4a" path="res://assets/textures/worn_concrete_diff.jpg" id="1_jabfw"]
+[ext_resource type="Texture2D" uid="uid://bq8uurnul4fm5" path="res://assets/textures/worn_concrete_orm.png" id="2_ta8d3"]
+
+[resource]
+albedo_texture = ExtResource("1_jabfw")
+orm_texture = ExtResource("2_ta8d3")
+normal_enabled = true

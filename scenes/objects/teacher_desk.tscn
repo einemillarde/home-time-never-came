@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://ca7xa0bfbepu"]
 
-[ext_resource type="Texture2D" uid="uid://c2hf084h8vfao" path="res://assets/scene1/sum-teachers-setup_oak_veneer_05_diff_1k.jpg" id="1_w5jjv"]
+[ext_resource type="Texture2D" uid="uid://c2hf084h8vfao" path="res://assets/textures/oak_veneer_diff.jpg" id="1_w5jjv"]
 [ext_resource type="Texture2D" uid="uid://d3xd2batic6io" path="res://assets/scene1/sum-teachers-setup_oak_veneer_05_rough.png" id="2_a0pfj"]
-[ext_resource type="Texture2D" uid="uid://c632kai74olcx" path="res://assets/scene1/sum-teachers-setup_oak_veneer_05_nor_gl.png" id="3_jhrvu"]
+[ext_resource type="Texture2D" uid="uid://c632kai74olcx" path="res://assets/textures/oak_veneer_nor.png" id="3_jhrvu"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ybo0j"]
 resource_name = "oak_veneer"

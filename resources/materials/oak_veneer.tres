@@ -1,0 +1,11 @@
+[gd_resource type="ORMMaterial3D" format=3 uid="uid://cgnkhcuyyluj3"]
+
+[ext_resource type="Texture2D" uid="uid://c2hf084h8vfao" path="res://assets/textures/oak_veneer_diff.jpg" id="1_qedir"]
+[ext_resource type="Texture2D" uid="uid://c632kai74olcx" path="res://assets/textures/oak_veneer_nor.png" id="2_qrr8i"]
+[ext_resource type="Texture2D" uid="uid://ch7ofiwgylwqy" path="res://assets/textures/oak_veneer_orm.png" id="3_ny2dr"]
+
+[resource]
+albedo_texture = ExtResource("1_qedir")
+orm_texture = ExtResource("3_ny2dr")
+normal_enabled = true
+normal_texture = ExtResource("2_qrr8i")

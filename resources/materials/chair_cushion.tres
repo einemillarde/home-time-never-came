@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://wlp0xscagrnk"]
+
+[ext_resource type="Texture2D" uid="uid://cw83lkmi2nuc4" path="res://assets/textures/chair_cushion_normal.png" id="1_5dhmm"]
+
+[resource]
+resource_name = "chair cushion"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.3113184, 0.3509519, 0.9063747, 1)
+roughness = 0.7
+normal_enabled = true
+normal_scale = 5.0
+normal_texture = ExtResource("1_5dhmm")

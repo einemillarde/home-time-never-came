@@ -1,12 +1,23 @@
 extends Node
 
+enum WindowMode {
+    WINDOWED,
+    MAXIMISED,
+    FULLSCREEN
+}
+
 const save_location := "user://save_file.json"
 const default_save_contents: Dictionary = {
     loadable = {
         player = {
             position = Vector3(0.0, 1.8665009, 2.1835206),
-            rotation = 0.0
+            rotation = 0.0,
         }
+    },
+    settings = {
+        master_volume = 100,
+        window_mode = WindowMode.MAXIMISED,
+        mouse_sensitivity = 0.005,
     }
 }
 
@@ -52,13 +63,16 @@ func load_file() -> bool:
     file.close()
     if not data is Dictionary:
         push_error("Save file does not contain a dictionary.")
-        return false
 
     var loadable: Variant = data.get("loadable")
     if not loadable is Dictionary:
         push_error("Save file is missing its loadable data.")
-        return false
+
+    var settings: Variant = data.get("loadable")
+    if not settings is Dictionary:
+        push_error("Save file is missing its loadable data.")
 
     save_contents = default_save_contents.duplicate(true)
     save_contents.loadable = loadable
+    save_contents.settings = settings
     return true

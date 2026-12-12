@@ -2,6 +2,7 @@ extends PanelContainer
 
 func _ready() -> void:
     hide()
+    process_mode = Node.PROCESS_MODE_ALWAYS
 
 
 func _on_back_btn_pressed() -> void:

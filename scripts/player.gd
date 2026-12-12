@@ -24,10 +24,8 @@ func _input(event: InputEvent) -> void:
     # The visible pause popup handles Escape itself. The player only opens it.
     if event.is_action_pressed("escape") and not get_tree().paused:
         escape_menu.pause_game()
-        get_viewport().set_input_as_handled()
     elif event.is_action_pressed("click") and not escape_menu.visible and not get_tree().paused:
         Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-        get_viewport().set_input_as_handled()
 
     if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
         rotate_y(-event.relative.x * mouse_sensitivity)
